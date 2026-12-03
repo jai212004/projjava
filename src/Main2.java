@@ -24,5 +24,6 @@ public class Main2 {
 //        Statement stat = con.createStatement();
 //        stat.executeUpdate("insert into alpha (vid , name , age) values ('123','jai',123)");
 //        System.out.println("k");
+        con.close();
     }
 }

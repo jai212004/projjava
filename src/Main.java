@@ -28,5 +28,6 @@ public class Main {
         while (res.next()){
             System.out.println(res.getString(1) + " -> " + res.getString(2));
         }
+        connection.close();
     }
 }
